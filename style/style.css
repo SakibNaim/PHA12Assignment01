@@ -262,3 +262,35 @@ form input[type="button"]{
     font-size: 67px;
     font-weight: bold;
 }
+
+
+footer{
+    text-align: center;
+    background-color: #FFFFFF;
+    padding:104px 300px 147px 300px;
+}
+
+.footer-logo{
+    color: #4E47FF;
+    font-weight: bold;
+}
+
+.ft-des{
+    color: #8987A1;
+    font-size: 14px;
+}
+
+
+.ft-list{
+    text-align: center;
+}
+.ft-list ul{
+    display: flex;
+      gap: 48px; 
+      justify-content: center;
+}
+.ft-list ul li{
+    list-style: none;
+    gap: 48px;
+        color: #8987A1;
+}
