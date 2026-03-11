@@ -1,0 +1,136 @@
+
+
+.raleway-fine{
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+
+
+/* header section created  */
+
+.hero-nav{
+    background-image: url("../Assets/Hero-bg.png");
+}
+
+.navvar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hd-title{
+    color: #4E47FF;
+    font-size: 34px;
+}
+
+.btn-primaryo1{
+    background-color: #4E47FF;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 16px;
+    border: none;
+    width: 132px;
+    height: 48px;
+
+}
+
+.hero-middle{
+    text-align: center;
+    padding: 150px;
+}
+
+/* main */
+
+.main01{
+    max-width:1140px;
+    margin-top: 116px;
+    margin-bottom: 116px;
+}
+
+.sect-fst01{
+    display: flex;
+    justify-content: space-around;
+
+   
+
+}
+
+.sect-fst01 img{
+    border-radius: 48px;
+    height: 328px;
+    width: 403px;
+}
+.action-left{
+   padding-top: 60px;
+   /* gap: 23px; */
+
+}
+
+.action-title{
+    font-size: 42px;
+    font-weight: bold;
+    margin: 0px;
+     /* gap: 23px; */
+
+}
+.act-title{
+    font-size: 24px;
+    color: rgba(37, 36, 50, 0.5);
+    font-weight: 300;
+
+}
+
+.btn-primaryo12{
+    background-color: #4E47FF;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 16px;
+    height: 48px;
+    width: 229px;
+    border: none;
+
+}
+
+/* sct-fst-02  numvber syetem*/
+
+.sect-fst02{
+    background-color: rgba(78, 71, 255, 0.1);
+    border-radius: 24px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 116px;
+    margin-bottom: 137px;
+    padding: 50px 142px;
+    
+}
+
+.number-title{
+    font-size: 35px;
+    font-weight: bold;
+
+}
+
+.number-title{
+    text-align: center;
+
+}
+.numer{
+    display: flex;
+    justify-content: space-around;
+}
+
+.number{
+    font-size: 80px;
+    color: #4E47FF;
+    margin: 0px;
+}
+
+.num-title{
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.5);
+}
