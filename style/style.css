@@ -46,10 +46,15 @@
 
 /* main */
 
-.main01{
+.se-bg{
+    background-color: rgba(214, 221, 237, 1);
+}
+
+.main01 section{
     max-width:1140px;
     margin-top: 116px;
     margin-bottom: 116px;
+    
 }
 
 .sect-fst01{
@@ -133,4 +138,47 @@
 .num-title{
     font-size: 20px;
     color: rgba(0, 0, 0, 0.5);
+}
+
+/* review section */
+
+.review-title{
+    text-align: center;
+    font-size: 45px;
+    font-weight: bold;
+
+}
+
+.review-blogs{
+    display: flex;
+    gap:20px;
+}
+
+
+
+.flex{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+    
+}
+
+.img-ilt{
+    border-radius: 50px;
+}
+
+.img-2{
+    margin-top: -12px;
+    
+}
+.sct-fst-03{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.reviews-data{
+    background-color: rgba(242, 237, 237, 1);
+    border-radius: 14px;
+    padding: 14px;
 }
